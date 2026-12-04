@@ -26,7 +26,7 @@ spec:
             - containerPort: 3000
           env:
             - name: SEMAPHORE_DB_DIALECT
-              value: bolt
+              value: sqlite
             - name: SEMAPHORE_ADMIN
               value: admin
             - name: SEMAPHORE_ADMIN_NAME
