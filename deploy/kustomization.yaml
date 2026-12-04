@@ -1,9 +1,11 @@
 resources:
-  - pvc.yaml
-  - deployment.yaml
-  - service.yaml
-  - ingress.yaml
+- pvc.yaml
+- deployment.yaml
+- service.yaml
+- ingress.yaml
 images:
-  - name: semaphore
-    newName: harbor.jtkaranja.co.ke/semaphore/semaphore
-    newTag: initial
+- name: semaphore
+  newName: harbor.jtkaranja.co.ke/semaphore/semaphore
+  newTag: bfcfacd582861dde0ba3dca6a0b7c1fb71d01bc8
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
